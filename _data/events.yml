@@ -27,6 +27,14 @@
   program: |-
     Rossini, Il barbiere di Siviglia
 
+- date: [2027-04-08]
+  type: Concert
+  location: |-
+    Moscow Virtuosi  
+    Zaryadye Hall, Moscow
+  program: |-
+    Program TBA
+
 - date: [2027-03-10]
   type: Concert
   location: |-
@@ -62,15 +70,13 @@
     Pskov, RU
   program: |-
     Works by Tchaikosvky  
-    Piano Concerto No. 1  
-    Romeo and Juliet  
-    Valse Scherzo  
-    Andante Cantabile…
+    Rococo Variations  
+    Romeo and Juliet…
 
 - date: [2026-12-05]
   type: Concert
   location: |-
-    Moscow State Symphony Orchestra    
+    Academy of Russian Music    
     Moscow, Philharmonia 2
   program: |-
     Tchaikosvky, The Sleeping Beauty
